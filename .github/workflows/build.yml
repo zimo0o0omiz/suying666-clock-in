@@ -32,8 +32,12 @@ jobs:
         run: |
           git config --global user.email "$EMAIL"
           git config --global user.name "bot"
-          git add .
-          git commit -m "auto-update"
-          git push -f
+          git add -A
+          if git diff --cached --quiet; then
+            echo "工作区无变更（hosts.txt 未更新），跳过提交"
+          else
+            git commit -m "auto-update"
+            git push -f
+          fi
         env:
           EMAIL: ${{ secrets.EMAIL }}
