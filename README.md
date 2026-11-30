@@ -18,4 +18,8 @@
 
 # Star History
 
-![](https://starchart.cc/ZimoLoveShuang/suying666-clock-in.svg?variant=adaptive)
+[![Star History Chart](https://api.star-history.com/svg?repos=zimo0o0omiz/suying666-clock-in&type=Date)](https://star-history.com/#zimo0o0omiz/suying666-clock-in&Date)
+
+# Fork History
+
+![Fork History](fork-history.svg)

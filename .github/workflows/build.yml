@@ -28,6 +28,11 @@ jobs:
           PASSWD: ${{ secrets.PASSWD }}
           KEY: ${{ secrets.KEY }}
 
+      - name: 3.5 update fork history svg...
+        run: python fork_history.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: 4. update github repository...
         run: |
           git config --global user.email "$EMAIL"
