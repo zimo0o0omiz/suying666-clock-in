@@ -3,7 +3,7 @@ on:
   push:
     branches: [ master ]
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '17 0 * * *'
 jobs:
   build:
     name: Suying666-clock-in by GitHub Actions
